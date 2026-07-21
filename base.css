@@ -1,0 +1,49 @@
+body{
+background: linear-gradient(90deg,#e9eef7,#f1e9f5);
+height:100vh;
+}
+
+.topbar{
+background:#ffffff;
+padding:15px 60px;
+box-shadow:0 2px 8px #000000(0,0,0,0.05);
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+/* título */
+.titulo{
+color:#a020f0;
+font-weight:600;
+}
+
+/* botão ativo */
+.btn-roxo{
+background: linear-gradient(90deg,#7b2ff7,#c026d3);
+color:white;
+border:none;
+}
+
+.btn-roxo:hover{
+opacity:0.9;
+}
+
+/* card */
+.card-planejamento{
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+padding:35px;
+}
+
+/* texto vazio */
+.texto-vazio{
+color:#6c757d;
+text-align:center;
+margin-top:40px;
+}
+
+/* card embaixo semanal*/
+.card.card-planejamento{
+    margin-top: 10px;
+}
