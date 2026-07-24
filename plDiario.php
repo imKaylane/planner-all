@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>planner all</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="base.css" rel="stylesheet">
+
+</head>
+
+
+<header>
+        <!-- TOPO -->
+    <?php include 'topbar.php'; ?>
+    <div class="container">
+
+</header>
+
+<body>
+
+    <!-- CARD CENTRAL -->
+    <div class="row justify-content-center mt-5">
+    <div class="col-md-8">
+    <div class="card card-planejamento">
+
+    <h2>Planejamento Diário</h2>
+
+                 <!------ DATA HOJE ------>
+    <p id="data"></p>
+
+    <script>
+        document.getElementById("data").innerHTML =
+            new Date().toLocaleDateString("pt-BR", {
+                weekday: "long",
+                day: "numeric",
+                month: "long",
+                year: "numeric"
+            });
+    </script>
+
+                <!-- FORM -->
+    <div class="row g-2 mt-3">
+    
+    <div class="col-md-3">
+    <input type="time" class="form-control">
+    </div>
+    
+    <div class="col-md-6">
+    <input type="text" class="form-control" placeholder="Adicionar nova tarefa...">
+    </div>
+    
+    <div class="col-md-3">
+    <button class="btn btn-roxo w-100">
+    + Adicionar
+    </button>
+    </div>
+    
+    </div>
+    
+    <!-- TEXTO SEM TAREFAS -->
+    <div class="texto-vazio">
+    <p>Nenhuma tarefa agendada para hoje.</p>
+    <small>
+    Adicione uma tarefa acima para começar!
+    </small>
+    </div>
+    
+         </div>
+        </div>
+      </div>
+    </div>
+
+<script src="trocarCont.js"></script>
+
+</body>
+</html>
