@@ -71,6 +71,7 @@
 
   </div>
 
+  <!-- carde tarefas -->
   <div class="card card-planejamento text-center">
     <p>Nenhuma tarefa semanal definida.</p>
     <small>Adicione tarefas que se repetem toda semana!</small>
@@ -80,7 +81,7 @@
       </div>
   </div>
 
-  <script src="trocarCont.js"></script>
+  <script src="funcoes.js"></script>
 
 </body>
 </html>

@@ -62,9 +62,16 @@
           <button class="btn btn-roxo w-100">+ Adicionar</button>
         </div>
 
-    </div>
+      </div>
+  </div>
 
-<script src="trocarCont.js"></script>
+        <!-- carde tarefas -->
+        <div class="card card-planejamento text-center">
+            <p>Nenhuma tarefa semanal definida.</p>
+            <small>Adicione tarefas que se repetem todo mes!</small>
+        </div>
+
+<script src="funcoes.js"></script>
 
 </body>
 </html>

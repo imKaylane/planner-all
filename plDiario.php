@@ -27,54 +27,49 @@
     <div class="col-md-8">
     <div class="card card-planejamento">
 
-    <h2>Planejamento Diário</h2>
+        <h2>Planejamento Diário</h2>
 
-                 <!------ DATA HOJE ------>
-    <p id="data"></p>
+        <!------ DATA HOJE ------>
+        <p id="data"></p>
 
-    <script>
-        document.getElementById("data").innerHTML =
-            new Date().toLocaleDateString("pt-BR", {
-                weekday: "long",
-                day: "numeric",
-                month: "long",
-                year: "numeric"
-            });
-    </script>
+        <script>
+            document.getElementById("data").innerHTML =
+                new Date().toLocaleDateString("pt-BR", {
+                    weekday: "long",
+                    day: "numeric",
+                    month: "long",
+                    year: "numeric"
+                });
+        </script>
 
-                <!-- FORM -->
-    <div class="row g-2 mt-3">
-    
-    <div class="col-md-3">
-    <input type="time" class="form-control">
-    </div>
-    
-    <div class="col-md-6">
-    <input type="text" class="form-control" placeholder="Adicionar nova tarefa...">
-    </div>
-    
-    <div class="col-md-3">
-    <button class="btn btn-roxo w-100">
-    + Adicionar
-    </button>
-    </div>
-    
-    </div>
-    
-    <!-- TEXTO SEM TAREFAS -->
-    <div class="texto-vazio">
-    <p>Nenhuma tarefa agendada para hoje.</p>
-    <small>
-    Adicione uma tarefa acima para começar!
-    </small>
-    </div>
-    
-         </div>
+        <!-- FORM -->
+        <div class="row g-2 mt-3">
+
+        <div class="col-md-3">
+            <input type="time" class="form-control">
         </div>
-      </div>
-    </div>
 
-<script src="trocarCont.js"></script>
+        <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Adicionar nova tarefa...">
+        </div>
+
+        <div class="col-md-3">
+            <button class="btn btn-roxo w-100">
+            + Adicionar
+            </button>
+        </div>
+
+        </div>
+
+        
+    </div>
+<!-- carde tarefas -->
+        <div class="card card-planejamento text-center">
+            <p>Nenhuma tarefa semanal definida.</p>
+            <small>Adicione tarefas que se repetem todos os dias!</small>
+        </div>
+      
+<script src="funcoes.js"></script>
 
 </body>
 </html>
