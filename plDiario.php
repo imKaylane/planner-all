@@ -1,3 +1,4 @@
+<?php include "conexao.php";?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -43,27 +44,39 @@
         </script>
 
         <!-- FORM -->
-        <div class="row g-2 mt-3">
+        <form method="POST">
+            <div class="row g-2 mt-3">
 
-        <div class="col-md-3">
-            <input type="time" class="form-control">
+            <div class="col-md-2">
+                <input type="time" name="horaTD" class="form-control">
+            </div>
+
+            <div class="col-md-2">
+                <select name="categoriaTD" class="form-select">
+                 <option selected disabled>categoria</option>
+                 <option>Estudos</option>
+                 <option>Saude</option>
+                 <option>Pessoal</option>
+                 <option>Trabalho</option>
+                 <option>Financeiro</option>
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <input type="text" name="descricaoTD" class="form-control" placeholder="Adicionar nova tarefa...">
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-roxo w-100">
+                + Adicionar
+                </button>
+            </div>
+
         </div>
-
-        <div class="col-md-6">
-            <input type="text" class="form-control" placeholder="Adicionar nova tarefa...">
+        </form>
         </div>
-
-        <div class="col-md-3">
-            <button class="btn btn-roxo w-100">
-            + Adicionar
-            </button>
-        </div>
-
-        </div>
-
         
-    </div>
-<!-- carde tarefas -->
+        <!-- carde tarefas -->
         <div class="card card-planejamento text-center">
             <p>Nenhuma tarefa semanal definida.</p>
             <small>Adicione tarefas que se repetem todos os dias!</small>

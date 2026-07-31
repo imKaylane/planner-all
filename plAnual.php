@@ -1,3 +1,4 @@
+<?include "conexao.php";?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -30,6 +31,7 @@
         <h2>Planejamento Anual</h2>
         <p class="text-muted">Organize suas tarefas anuais</p>
 
+    <form method="POST"> 
     <div class="row g-2 mt-3">
        
             <!---- down list ---->
@@ -84,6 +86,7 @@
         </div> 
 
         </div>
+    </form>
         </div>
 
         <!-- carde tarefas -->
